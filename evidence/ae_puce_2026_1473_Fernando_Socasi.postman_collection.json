@@ -1,0 +1,81 @@
+{
+  "info": {
+    "_postman_id": "5b4a2a0d-8f52-4c41-8e8d-0fd98c1fdb13",
+    "name": "ae_puce_2026_1473_Fernando_Socasi Parking",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "GET /api/parking-spaces/available",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/parking-spaces/available",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "parking-spaces", "available"]
+        }
+      }
+    },
+    {
+      "name": "POST /api/parking/entries",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"plate\": \"ABC123\",\n  \"spaceId\": 1\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/parking/entries",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "parking", "entries"]
+        }
+      }
+    },
+    {
+      "name": "POST /api/parking/exits",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer {{token}}",
+            "type": "text"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"ticketId\": 1\n}"
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/parking/exits",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8080",
+          "path": ["api", "parking", "exits"]
+        }
+      }
+    }
+  ]
+}
